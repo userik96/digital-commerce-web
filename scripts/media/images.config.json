@@ -1,0 +1,9 @@
+{
+  "version": "v1",
+  "images": [
+    { "id": "cta-horizon", "brief": "IMG-01", "master": "assets-master/images/higgsfield/img01-a.png", "ratio": "21:9", "position": "south", "widths": [960, 1600, 2400] },
+    { "id": "shopify-devices", "brief": "IMG-02", "master": "assets-master/images/higgsfield/img02-c.png", "ratio": "1:1", "position": "centre", "widths": [640, 960, 1280] },
+    { "id": "about-network", "brief": "IMG-03", "master": "assets-master/images/higgsfield/img03-c.png", "ratio": "4:5", "position": "centre", "widths": [480, 720, 960] },
+    { "id": "shopify-counter", "brief": "IMG-04", "master": "assets-master/images/higgsfield/img04-b.png", "ratio": "16:9", "position": "centre", "widths": [1280, 1920, 2560] }
+  ]
+}

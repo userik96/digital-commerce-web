@@ -27,7 +27,6 @@ export const homeShopify = {
   secondaryTitle: 'One customer. Every channel.',
   secondaryBody: 'Online, in store and in between, the same customer, order and stock information supports every touchpoint.',
   cta: { label: 'Explore Shopify', href: '/shopify' },
-  imageAlt: 'A laptop, phone and payment terminal on a dark studio platform, joined by lines of green light',
 } as const;
 
 export const homeServices = {

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ButtonLink } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
+import { ResponsiveImage } from '@/components/ui/ResponsiveImage';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import { shopifyVisual } from '@/content/media';
 import { homeShopify as copy } from '@/content/pages/home';
@@ -32,11 +33,7 @@ export function ShopifySection() {
           <ButtonLink href={copy.cta.href}>{copy.cta.label}</ButtonLink>
         </div>
         <figure className={styles.visual}>
-          <picture>
-            <source type="image/avif" srcSet={shopifyVisual.avif} sizes="(min-width: 64rem) 40vw, 100vw" />
-            <source type="image/webp" srcSet={shopifyVisual.webp} sizes="(min-width: 64rem) 40vw, 100vw" />
-            <img src={shopifyVisual.jpg} width={shopifyVisual.width} height={shopifyVisual.height} alt={copy.imageAlt} loading="lazy" decoding="async" />
-          </picture>
+          <ResponsiveImage image={shopifyVisual} sizes="(min-width: 64rem) 40vw, 100vw" />
         </figure>
       </div>
     </section>

@@ -38,6 +38,7 @@ to see the internal `/styleguide` board.
 | `npm run test` / `npm run test:e2e` | unit tests / Playwright (starts or reuses a production server on :3100) |
 | `npm run media:hero` | rebuild hero posters, frames and manifest from `assets-master/video/hero-master.mp4` (not in git) |
 | `npm run media:hero:check` | validate the committed hero manifest |
+| `npm run media:images` | rebuild the Higgsfield stills from `assets-master/images/` (`media:images:check` validates them) |
 | `npm run media:og` / `npm run media:brand` | regenerate the social image / web logo copies |
 | `npm run qa:overflow` · `qa:budgets` · `qa:hero` · `qa:screens` | checks against a running server (`npx next start -p 3100`) |
 | `npm run qa:contrast` | WCAG contrast table for the token palette |

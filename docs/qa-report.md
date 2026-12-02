@@ -86,13 +86,13 @@ The simulated-throttling LCP is a modelling artefact. The DevTools-throttled run
 | R1 | Process timeline: rail ran through the step numbers and the markers collided with the heading (a global reset out-ranked the module). | High: visible defect on Home and Services | **Done** (D46). Fixed at the root so no other list can regress. |
 | R2 | Decorative SVG flows animated forever (motion fatigue, WCAG 2.2.2, main-thread cost). | High | **Done**: 3 iterations (D47). |
 | R3 | Off-screen homepage sections cost layout and paint on load (TBT 700 ms). | High | **Done**: `content-visibility` (D47), TBT 340 ms. |
-| R4 | The §04 Shopify section reuses the hero photograph, so the homepage shows the same scene twice. | High: weakens the narrative | **Waiting for owner**: IMG-02 brief and ≈6–24 credits (`docs/image-briefs.md`). |
+| R4 | The §04 Shopify section reuses the hero photograph, so the homepage shows the same scene twice. | High: weakens the narrative | **Done** (D51): new IMG-02 still. |
 | R5 | Mobile homepage is about 14,900 px long. The ecosystem list and the eight solution cards dominate. | Medium | Proposed: collapse the mobile solution bento to a 2-column compact grid after the feature card. |
 | R6 | Simulator idle state: the empty progress track reads as a stray rule above "PENDING" rows. | Medium | Proposed: hide the track until the first step, or label it "0 / 6". |
-| R7 | Final CTA band and footer are both dark with a teal glow, so the page end feels like one long block. | Medium | Proposed: IMG-01 background, or a hairline plus a spacing step between them. |
+| R7 | Final CTA band and footer are both dark with a teal glow, so the page end feels like one long block. | Medium | **Done** (D51): IMG-01 horizon behind every CTA band. |
 | R8 | Hydration TBT on long pages. | Medium | Proposed: `next/dynamic` for the simulator and builder, with server-rendered placeholders of the same size. |
 | R9 | The "Why Digital Commerce" left column is a large empty field at 1440 px. | Low | Proposed: make the heading sticky while the three principles scroll. |
-| R10 | `/about` and `/shopify` heroes are text-only next to rich home sections. | Low | Waiting for owner: IMG-03 and IMG-04 briefs. |
+| R10 | `/about` and `/shopify` heroes are text-only next to rich home sections. | Low | **Done** (D51, D52): IMG-03 aside on `/about`, IMG-04 backdrop on `/shopify`. |
 
 ## Open defects
 

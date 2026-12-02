@@ -1,0 +1,254 @@
+{
+  "version": "v1",
+  "generated": "scripts/media/build-images.mjs",
+  "images": {
+    "cta-horizon": {
+      "brief": "IMG-01",
+      "ratio": "21:9",
+      "width": 2400,
+      "height": 1029,
+      "files": [
+        {
+          "src": "/media/images/v1/cta-horizon-960.avif",
+          "width": 960,
+          "format": "avif",
+          "bytes": 4901
+        },
+        {
+          "src": "/media/images/v1/cta-horizon-960.webp",
+          "width": 960,
+          "format": "webp",
+          "bytes": 6952
+        },
+        {
+          "src": "/media/images/v1/cta-horizon-960.jpg",
+          "width": 960,
+          "format": "jpg",
+          "bytes": 11542
+        },
+        {
+          "src": "/media/images/v1/cta-horizon-1600.avif",
+          "width": 1600,
+          "format": "avif",
+          "bytes": 10744
+        },
+        {
+          "src": "/media/images/v1/cta-horizon-1600.webp",
+          "width": 1600,
+          "format": "webp",
+          "bytes": 15478
+        },
+        {
+          "src": "/media/images/v1/cta-horizon-1600.jpg",
+          "width": 1600,
+          "format": "jpg",
+          "bytes": 25872
+        },
+        {
+          "src": "/media/images/v1/cta-horizon-2400.avif",
+          "width": 2400,
+          "format": "avif",
+          "bytes": 19940
+        },
+        {
+          "src": "/media/images/v1/cta-horizon-2400.webp",
+          "width": 2400,
+          "format": "webp",
+          "bytes": 30346
+        },
+        {
+          "src": "/media/images/v1/cta-horizon-2400.jpg",
+          "width": 2400,
+          "format": "jpg",
+          "bytes": 50474
+        }
+      ]
+    },
+    "shopify-devices": {
+      "brief": "IMG-02",
+      "ratio": "1:1",
+      "width": 1280,
+      "height": 1280,
+      "files": [
+        {
+          "src": "/media/images/v1/shopify-devices-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 14872
+        },
+        {
+          "src": "/media/images/v1/shopify-devices-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 23160
+        },
+        {
+          "src": "/media/images/v1/shopify-devices-640.jpg",
+          "width": 640,
+          "format": "jpg",
+          "bytes": 34625
+        },
+        {
+          "src": "/media/images/v1/shopify-devices-960.avif",
+          "width": 960,
+          "format": "avif",
+          "bytes": 26776
+        },
+        {
+          "src": "/media/images/v1/shopify-devices-960.webp",
+          "width": 960,
+          "format": "webp",
+          "bytes": 41740
+        },
+        {
+          "src": "/media/images/v1/shopify-devices-960.jpg",
+          "width": 960,
+          "format": "jpg",
+          "bytes": 63773
+        },
+        {
+          "src": "/media/images/v1/shopify-devices-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 40499
+        },
+        {
+          "src": "/media/images/v1/shopify-devices-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 64658
+        },
+        {
+          "src": "/media/images/v1/shopify-devices-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 99179
+        }
+      ]
+    },
+    "about-network": {
+      "brief": "IMG-03",
+      "ratio": "4:5",
+      "width": 960,
+      "height": 1200,
+      "files": [
+        {
+          "src": "/media/images/v1/about-network-480.avif",
+          "width": 480,
+          "format": "avif",
+          "bytes": 8657
+        },
+        {
+          "src": "/media/images/v1/about-network-480.webp",
+          "width": 480,
+          "format": "webp",
+          "bytes": 9676
+        },
+        {
+          "src": "/media/images/v1/about-network-480.jpg",
+          "width": 480,
+          "format": "jpg",
+          "bytes": 16866
+        },
+        {
+          "src": "/media/images/v1/about-network-720.avif",
+          "width": 720,
+          "format": "avif",
+          "bytes": 12933
+        },
+        {
+          "src": "/media/images/v1/about-network-720.webp",
+          "width": 720,
+          "format": "webp",
+          "bytes": 16446
+        },
+        {
+          "src": "/media/images/v1/about-network-720.jpg",
+          "width": 720,
+          "format": "jpg",
+          "bytes": 29168
+        },
+        {
+          "src": "/media/images/v1/about-network-960.avif",
+          "width": 960,
+          "format": "avif",
+          "bytes": 19121
+        },
+        {
+          "src": "/media/images/v1/about-network-960.webp",
+          "width": 960,
+          "format": "webp",
+          "bytes": 24794
+        },
+        {
+          "src": "/media/images/v1/about-network-960.jpg",
+          "width": 960,
+          "format": "jpg",
+          "bytes": 43708
+        }
+      ]
+    },
+    "shopify-counter": {
+      "brief": "IMG-04",
+      "ratio": "16:9",
+      "width": 2560,
+      "height": 1440,
+      "files": [
+        {
+          "src": "/media/images/v1/shopify-counter-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 13456
+        },
+        {
+          "src": "/media/images/v1/shopify-counter-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 21364
+        },
+        {
+          "src": "/media/images/v1/shopify-counter-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 35405
+        },
+        {
+          "src": "/media/images/v1/shopify-counter-1920.avif",
+          "width": 1920,
+          "format": "avif",
+          "bytes": 23310
+        },
+        {
+          "src": "/media/images/v1/shopify-counter-1920.webp",
+          "width": 1920,
+          "format": "webp",
+          "bytes": 37026
+        },
+        {
+          "src": "/media/images/v1/shopify-counter-1920.jpg",
+          "width": 1920,
+          "format": "jpg",
+          "bytes": 63159
+        },
+        {
+          "src": "/media/images/v1/shopify-counter-2560.avif",
+          "width": 2560,
+          "format": "avif",
+          "bytes": 35199
+        },
+        {
+          "src": "/media/images/v1/shopify-counter-2560.webp",
+          "width": 2560,
+          "format": "webp",
+          "bytes": 56432
+        },
+        {
+          "src": "/media/images/v1/shopify-counter-2560.jpg",
+          "width": 2560,
+          "format": "jpg",
+          "bytes": 96837
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "shot": "page-home",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 477,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-solutions",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 411,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-solutions-payments",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 439,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-shopify",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 437,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-services",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 423,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-about",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 436,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-contact",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 410,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-contact-thank-you",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 416,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-privacy",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 409,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-cookies",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 417,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-home",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 367,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-solutions",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 344,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-solutions-payments",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 361,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-shopify",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 354,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-services",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 330,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-about",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 344,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-contact",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 333,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-contact-thank-you",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 332,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-privacy",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 328,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "page-cookies",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 328,
+    "consoleErrors": [],
+    "notFound": []
+  }
+]

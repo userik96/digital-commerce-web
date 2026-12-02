@@ -1,8 +1,8 @@
-import Link from 'next/link';
 import { ButtonLink } from '@/components/ui/Button';
 import { CtaBand } from '@/components/ui/CtaBand';
 import { Icon } from '@/components/ui/Icon';
 import { PageHero } from '@/components/ui/PageHero';
+import { shopifyHeroBackdrop } from '@/content/media';
 import { routeMeta } from '@/content/meta';
 import { homeFinalCta } from '@/content/pages/home';
 import { shopifyPage as copy } from '@/content/pages/shopify';
@@ -18,19 +18,7 @@ export default function ShopifyPage() {
         eyebrow={copy.eyebrow}
         title={copy.title}
         intro={copy.intro}
-        aside={
-          <ul role="list" className={styles.cards}>
-            {copy.cards.map((c) => (
-              <li key={c.id}>
-                <Link href={`#${c.id}`} className={styles.card}>
-                  <span className={styles.cardName}>{c.name}</span>
-                  <span className={styles.cardSummary}>{c.summary}</span>
-                  <Icon name="arrow-down-right" size={18} className={styles.cardIcon} />
-                </Link>
-              </li>
-            ))}
-          </ul>
-        }
+        backdrop={shopifyHeroBackdrop}
       />
 
       <section className="section" data-theme="light" aria-label={copy.title}>

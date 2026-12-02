@@ -1,14 +1,14 @@
-.band { overflow: hidden; isolation: isolate; border-top: 1px solid var(--border); }
-.glow {
+.band { position: relative; overflow: hidden; isolation: isolate; border-top: 1px solid var(--border); }
+.backdrop { position: absolute; inset: 0; z-index: -2; }
+.backdropImg { width: 100%; height: 100%; object-fit: cover; object-position: center bottom; }
+/* Scrim: keeps the headline on near-black at every crop (text contrast never depends on the photo). */
+.band::after {
+  content: "";
   position: absolute;
+  inset: 0;
   z-index: -1;
-  width: min(70rem, 120vw);
-  aspect-ratio: 2 / 1;
-  left: 50%;
-  bottom: -40%;
-  transform: translateX(-50%);
-  background: var(--dc-glow);
-  filter: blur(20px);
+  background: linear-gradient(to bottom, var(--dc-obsidian) 0%, color-mix(in srgb, var(--dc-obsidian) 70%, transparent) 55%, transparent 100%);
+  pointer-events: none;
 }
 .inner { display: grid; justify-items: center; text-align: center; gap: var(--space-5); }
 .title { max-width: 16ch; }

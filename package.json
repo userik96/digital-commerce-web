@@ -17,6 +17,8 @@
     "verify": "npm run typecheck && npm run lint && npm run test && npm run build",
     "media:hero": "node scripts/media/build-hero.mjs",
     "media:hero:check": "node scripts/media/build-hero.mjs --check",
+    "media:images": "node scripts/media/build-images.mjs",
+    "media:images:check": "node scripts/media/build-images.mjs --check",
     "media:og": "node scripts/media/build-og.mjs",
     "media:brand": "node scripts/media/optimise-brand.mjs",
     "qa:overflow": "node scripts/qa/check-overflow.mjs",

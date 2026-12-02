@@ -40,3 +40,20 @@ AAC LC audio track present (discarded in derivatives); bitrate 2.94 Mb/s; 2 keyf
   frame 40 (frames 0–39 are near-black motion blur — a poor first canvas frame). Chapters by
   manifest index: storefront 0–11, channels 12–29, connections 30–60, unified-commerce 61–111.
 - **Rights:** not established by inspection — owner confirmation required before production.
+
+## Generated stills (Higgsfield, approved 2026-12-02)
+
+Masters: `assets-master/images/higgsfield/img0N-{a,b,c}.png` (git-ignored; keep a backup). Derived files:
+`public/media/images/v1/` via `npm run media:images` (config `scripts/media/images.config.json`; the
+manifest `images.json` is generated). Model: Higgsfield `gpt_image_2_6`, quality high, 2k; 2 credits each,
+12 generated = 24 credits. Rights: generated under the owner's Higgsfield account for this website.
+
+| ID | Asset | Used in | Master (job id) | Crop | Largest AVIF |
+|---|---|---|---|---|---|
+| G01 | `cta-horizon` (IMG-01 v. a) | Every closing CTA band (decorative, `alt=""`) | img01-a (`73f540af…`) | 21:9, bottom | 19 KB @2400 |
+| G02 | `shopify-devices` (IMG-02 v. c) | Home §04 Shopify section (informative alt in `content/media.ts`) | img02-c (`19faeadb…`) | 1:1 | 40 KB @1280 |
+| G03 | `about-network` (IMG-03 v. c) | `/about` hero aside (decorative) | img03-c (`d4aa633d…`) | 4:5 desktop, 16:9 mobile (CSS) | 19 KB @960 |
+| G04 | `shopify-counter` (IMG-04 v. b) | `/shopify` hero backdrop (decorative, LCP, eager) | img04-b (`d5e909f3…`) | 16:9 | 34 KB @2560 |
+
+Review checklist, all four: no readable text ✅ · no logos or brand names ✅ · crop checked at 390 and 1440 px ✅
+· overlaid copy on solid scrim, so AA does not depend on the photo ✅. Unused variants stay in the masters folder.

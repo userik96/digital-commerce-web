@@ -1,5 +1,7 @@
 import { CtaBand } from '@/components/ui/CtaBand';
 import { PageHero } from '@/components/ui/PageHero';
+import { ResponsiveImage } from '@/components/ui/ResponsiveImage';
+import { aboutVisual } from '@/content/media';
 import { routeMeta } from '@/content/meta';
 import { aboutPage as copy } from '@/content/pages/about';
 import { homeFinalCta } from '@/content/pages/home';
@@ -16,7 +18,12 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <>
-      <PageHero eyebrow={copy.eyebrow} title={copy.title} intro={copy.intro} />
+      <PageHero
+        eyebrow={copy.eyebrow}
+        title={copy.title}
+        intro={copy.intro}
+        aside={<ResponsiveImage image={aboutVisual} sizes="(min-width: 64rem) 34vw, 100vw" priority className={styles.visual} />}
+      />
       <section className="section" data-theme="light" aria-labelledby="approach-title">
         <div className={`container ${styles.approach}`}>
           <h2 id="approach-title" className="t-display">{copy.approachTitle}</h2>

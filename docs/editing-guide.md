@@ -44,6 +44,7 @@ The Shopify Partner badge, client logos and testimonials need written evidence a
 ## Images
 
 - Never drop a raw photo into `public/`. Images go through the pipeline described in `docs/asset-register.md`: AVIF, WebP and JPEG sizes in a versioned folder. Register each image (source, licence, where it is used) and write alt text in `src/content/media.ts`.
+- **To swap a still:** put the new master PNG in `assets-master/images/`, point its entry in `scripts/media/images.config.json` at it (bump `version` to `v2` so caches cannot serve the old file), run `npm run media:images`, and update the alt text in `src/content/media.ts`.
 - Planned AI images and their prompts: `docs/image-briefs.md`. Nothing is generated without approval of the credit estimate.
 - Logos: use only the files in `public/brand/`. Never recreate the wordmark with a font.
 

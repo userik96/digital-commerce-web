@@ -1,8 +1,7 @@
-# Image briefs — Higgsfield (awaiting owner approval)
+# Image briefs — Higgsfield
 
-**Status: NOT GENERATED.** Nothing below has been generated. The site works without these images:
-each slot has a shipped fallback. Generation happens only after the owner approves the briefs and the
-credit estimate (master prompt §5).
+**Status: GENERATED and in use (owner approved 2026-12-02).** 12 images = 24 credits (2 each, price re-checked before
+submission). Selected variants and their slots: `docs/asset-register.md` → *Generated stills*. Decision D51.
 
 ## Shared art direction
 

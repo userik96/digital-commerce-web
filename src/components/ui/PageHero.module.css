@@ -30,3 +30,22 @@
 .intro { max-width: 38rem; }
 .actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-block-start: var(--space-3); }
 .aside { min-width: 0; }
+
+/* Optional full-bleed backdrop (e.g. /shopify). The scrim keeps the copy column on solid obsidian. */
+.backdrop { position: absolute; inset: 0; }
+.backdropImg { width: 100%; height: 100%; object-fit: cover; object-position: 75% center; }
+.withBackdrop::before { z-index: 1; }
+.withBackdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--dc-obsidian) 55%, transparent), var(--dc-obsidian) 92%);
+  pointer-events: none;
+}
+.withBackdrop .inner { z-index: 2; }
+@media (min-width: 64rem) {
+  .withBackdrop .inner { min-height: clamp(30rem, 42vw, 40rem); align-content: center; }
+  .withBackdrop::after {
+    background: linear-gradient(to right, var(--dc-obsidian) 0%, var(--dc-obsidian) 32%, color-mix(in srgb, var(--dc-obsidian) 40%, transparent) 62%, transparent 100%);
+  }
+}

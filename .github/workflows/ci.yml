@@ -19,6 +19,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run media:hero:check
+      - run: npm run media:images:check
       - run: npm run verify
       - run: npx playwright install --with-deps chromium
       - name: e2e (Playwright starts the production server on :3100)

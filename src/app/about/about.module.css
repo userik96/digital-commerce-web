@@ -15,3 +15,11 @@
   background: var(--surface);
 }
 .index { color: var(--accent); }
+
+/* IMG-03 aside (decorative). Mobile: a short landscape crop so the intro stays near the top. */
+.visual { display: block; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border); }
+.visual img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+@media (min-width: 64rem) {
+  .visual { max-width: 26rem; margin-inline-start: auto; }
+  .visual img { aspect-ratio: 4 / 5; }
+}
