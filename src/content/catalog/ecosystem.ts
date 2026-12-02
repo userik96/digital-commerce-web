@@ -61,7 +61,7 @@ export const ecosystemNodes: readonly EcosystemNode[] = [
   },
   {
     id: 'payments', label: 'Payments', capability: 'payments', href: '/solutions/payments',
-    description: 'Payment providers that authorise transactions and report payment status.',
+    description: 'Payment providers that authorize transactions and report payment status.',
     entities: ['Authorization', 'Payment status'], related: ['shopify', 'fiscalization'],
   },
   {
