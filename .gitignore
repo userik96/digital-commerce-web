@@ -1,0 +1,28 @@
+# deps / build
+node_modules/
+.next/
+out/
+dist/
+.astro/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# env
+.env
+.env.*
+!.env.example
+
+# master media (never commit)
+assets-master/
+public/video/*.mp4
+
+# test output
+playwright-report/
+test-results/
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
