@@ -2,7 +2,8 @@
 
 /* Mobile: text above media (spec §5). */
 .stage { display: flex; flex-direction: column-reverse; }
-.media { display: block; width: 100%; aspect-ratio: 1 / 1; }
+.media { position: relative; display: block; width: 100%; aspect-ratio: 1 / 1; }
+.picture { display: block; width: 100%; height: 100%; }
 .poster { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
 .scrim { display: none; }
 .content { position: relative; padding-block: var(--space-8) var(--space-5); }
@@ -46,4 +47,55 @@
   .content { padding-block: var(--space-9); }
   .content > * { max-width: min(40rem, 46vw); }
   .lead { max-width: min(30rem, 36vw); }
+}
+
+/* ---------- Canvas scroll sequence (desktop enhancement, spec §7.5) ----------
+ * data-sequence="on" is set by HeroSequence only when eligible and the manifest loaded.
+ * Static/reduced/mobile modes never get the tall wrapper (no blank scroll space). */
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 480ms var(--ease-out);
+}
+.canvas[data-ready='true'] { opacity: 1; }
+.skip, .chapters { display: none; }
+
+@media (min-width: 64rem) {
+  .hero[data-sequence='on'] { height: 400svh; }
+  .hero[data-sequence='on'] .stage {
+    position: sticky;
+    top: var(--header-h);
+    height: calc(100svh - var(--header-h));
+    min-height: 0;
+    max-height: none;
+  }
+  .hero[data-sequence='on'] .skip {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-block-start: var(--space-5);
+    font-size: var(--fs-small);
+    color: var(--dc-muted-dark);
+  }
+  .hero[data-sequence='on'] .skip:hover { color: var(--dc-white); }
+
+  /* Decorative chapter indicator (aria-hidden): active label follows the frame. */
+  .hero[data-sequence='on'] .chapters {
+    position: absolute;
+    right: var(--gutter);
+    bottom: var(--space-6);
+    display: flex;
+    gap: var(--space-5);
+    font-family: var(--font-mono);
+    font-size: var(--fs-label);
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+  }
+  .chapter { display: inline-flex; gap: var(--space-2); color: color-mix(in srgb, var(--dc-white) 40%, transparent); transition: color var(--dur-ui) var(--ease-out); }
+  .chapter[data-active] { color: var(--dc-white); }
+  .chapterIndex { color: var(--dc-teal); }
 }
