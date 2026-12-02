@@ -1,7 +1,15 @@
 # Deployment runbook
 
-From a local repository to a live custom domain. **Every step in sections 1–7 has external effects.**
-They run only after the owner approves them. Nothing here has been done yet (as of 2026-12-02).
+From a local repository to a live custom domain. **Every step in sections 1–7 has external effects**
+and runs only after the owner approves it.
+
+**Current state (2026-12-02):** steps 1 and 2 are done (D53).
+- Repository: https://github.com/userik96/digital-commerce-web (private)
+- Vercel project: `digital-commerce-web` (team `iljazkasi-4534`)
+- **Preview link:** https://digital-commerce-web-git-preview-iljazkasi-4534.vercel.app (log in to Vercel to view)
+- To update the preview: `git push origin main:preview`.
+- Production builds from `main` are skipped by the Ignored Build Step until `INQUIRY_DELIVERY=resend` is set for Production. At that point they build normally.
+- Next: steps 3–7.
 
 Order: GitHub → Vercel preview → services (Upstash, Resend) → launch gates → Vercel Pro → domain → indexing.
 
