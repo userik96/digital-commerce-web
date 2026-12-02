@@ -1,0 +1,117 @@
+/*
+ * Digital Commerce design tokens — the ONLY place raw colours, font stacks and motion
+ * curves are defined. Rationale + contrast results: docs/design-system.md.
+ * Logo colours (#22E5B5, #087A61, #0B0C0D) are taken unchanged from public/brand/logo/*.svg.
+ */
+:root {
+  /* ---- Palette: dark family (hue anchored on the logo teal, 165°) -------------------- */
+  --dc-obsidian: #0b0c0d;      /* logo ink, manifest theme colour */
+  --dc-carbon: #111614;
+  --dc-graphite: #18201c;
+  --dc-forest: #0a2a20;
+  --dc-border-dark: #2a3832;
+  --dc-muted-dark: #a9b8b1;
+
+  /* ---- Palette: accents -------------------------------------------------------------- */
+  --dc-teal: #22e5b5;          /* logo teal — primary accent */
+  --dc-green: #22e58d;         /* logo teal −12° hue: gradient end only */
+  --dc-turquoise: #22e5d2;     /* logo teal +9° hue: gradient end only */
+  --dc-deep-teal: #087a61;     /* logo teal for light surfaces — links/focus on porcelain */
+
+  /* ---- Palette: light family ------------------------------------------------------- */
+  --dc-porcelain: #f4f6f3;
+  --dc-white: #ffffff;
+  --dc-ink: #0e1412;
+  --dc-muted-light: #45534d;
+  --dc-border-light: #cdd6d0;
+
+  /* ---- Feedback ---------------------------------------------------------------------- */
+  --dc-error-dark: #ffb4ab;
+  --dc-error-light: #a32020;
+
+  /* ---- Gradients (ambient artwork + selected CTAs only) ------------------------------ */
+  --dc-gradient-brand: linear-gradient(120deg, var(--dc-green) 0%, var(--dc-teal) 50%, var(--dc-turquoise) 100%);
+  --dc-gradient-ambient: radial-gradient(120% 90% at 85% 0%, rgb(10 42 32 / 0.95) 0%, rgb(11 12 13 / 0) 60%);
+  --dc-glow: radial-gradient(closest-side, rgb(34 229 181 / 0.22), rgb(34 229 181 / 0));
+
+  /* ---- Typography -------------------------------------------------------------------- */
+  --font-heading: var(--font-manrope), 'Manrope Fallback', system-ui, 'Segoe UI', Arial, sans-serif;
+  --font-body: var(--font-inter), 'Inter Fallback', system-ui, 'Segoe UI', Arial, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+
+  /* Fluid scale — within the bands of spec §3.2 (mobile 390 → desktop 1280+) */
+  --fs-hero: clamp(2.5rem, 1.2rem + 5.4vw, 6rem);          /* 40 → 96 */
+  --fs-display: clamp(2rem, 1.25rem + 3vw, 4rem);           /* 32 → 64 (section H2) */
+  --fs-h3: clamp(1.375rem, 1.2rem + 0.6vw, 1.75rem);        /* 22 → 28 (card heading) */
+  --fs-h4: clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem);
+  --fs-lead: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+  --fs-body: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);       /* 16 → 18 */
+  --fs-small: 0.9375rem;
+  --fs-label: clamp(0.75rem, 0.72rem + 0.1vw, 0.8125rem);   /* 12 → 13 */
+
+  --lh-hero: 1.04;
+  --lh-display: 1.1;
+  --lh-heading: 1.2;
+  --lh-body: 1.6;
+  --tracking-hero: -0.045em;
+  --tracking-display: -0.035em;
+  --tracking-heading: -0.02em;
+  --tracking-label: 0.08em;
+  --measure: 66ch;
+
+  /* ---- Space (spec scale) ------------------------------------------------------------ */
+  --space-1: 0.25rem;  /* 4 */
+  --space-2: 0.5rem;   /* 8 */
+  --space-3: 0.75rem;  /* 12 */
+  --space-4: 1rem;     /* 16 */
+  --space-5: 1.5rem;   /* 24 */
+  --space-6: 2rem;     /* 32 */
+  --space-7: 3rem;     /* 48 */
+  --space-8: 4rem;     /* 64 */
+  --space-9: 6rem;     /* 96 */
+  --space-10: 8rem;    /* 128 */
+  --section-pad: clamp(3.5rem, 2rem + 6vw, 8rem); /* 56 → 128 */
+
+  /* ---- Layout ------------------------------------------------------------------------ */
+  --container: 80rem; /* 1280 */
+  --gutter: clamp(1rem, 0.4rem + 2.6vw, 4rem); /* 16 → 24 @ ~690 … 64 on large */
+  --grid-gap: clamp(1rem, 0.6rem + 1vw, 1.5rem);
+  --header-h: 4rem;  /* 64 mobile */
+
+  /* ---- Shape & depth ----------------------------------------------------------------- */
+  --radius-sm: 0.5rem;
+  --radius-btn: 0.75rem;   /* 12 */
+  --radius-card: 1.25rem;  /* 20 */
+  --radius-lg: 1.5rem;     /* 24 */
+  --radius-pill: 999px;
+  --shadow-light: 0 1px 2px rgb(14 20 18 / 0.04), 0 12px 32px -16px rgb(14 20 18 / 0.18);
+  --shadow-dark: 0 24px 48px -24px rgb(0 0 0 / 0.7);
+  --shadow-glow: 0 0 0 1px rgb(34 229 181 / 0.4), 0 10px 36px -10px rgb(34 229 181 / 0.45);
+
+  /* ---- Motion (spec §3.3) ------------------------------------------------------------ */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);       /* "glide": reveals, panels */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);   /* hero, emphatic entrances */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);    /* state swaps, toggles */
+  --ease-snap: cubic-bezier(0.3, 1.4, 0.6, 1);      /* tiny overshoot: press release, magnetic */
+  --dur-fast: 140ms;
+  --dur-ui: 200ms;
+  --dur-slow: 220ms;
+  --dur-reveal: 560ms;
+  --stagger: 55ms;
+  --reveal-distance: 18px;
+
+  /* ---- Layers ------------------------------------------------------------------------ */
+  --z-header: 50;
+  --z-menu: 60;
+  --z-skip: 100;
+}
+
+@media (min-width: 64rem) {
+  :root { --header-h: 5rem; } /* 80 desktop */
+}
+
+/* Effective reduced motion = OS preference OR the site's own toggle (data-motion). */
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur-ui: 0ms; --dur-slow: 0ms; --dur-reveal: 0ms; --stagger: 0ms; --reveal-distance: 0px; }
+}
+:root[data-motion='reduce'] { --dur-fast: 0ms; --dur-ui: 0ms; --dur-slow: 0ms; --dur-reveal: 0ms; --stagger: 0ms; --reveal-distance: 0px; }

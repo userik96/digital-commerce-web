@@ -1,0 +1,32 @@
+{
+  "$comment": "Approved processing parameters for hero V01. Frame numbers are SOURCE frame indices (0-based, 24 fps master). Values set from visual inspection on 2026-12-02 - see docs/asset-register.md. Edit here, then run `npm run media:hero`.",
+  "assetVersion": "v1",
+  "source": "assets-master/video/hero-master.mp4",
+  "trim": { "start": 40, "end": 187 },
+  "desktop": { "frameCount": 112, "width": 1600, "quality": 74 },
+  "posters": {
+    "finalFrame": 187,
+    "startFrame": 40,
+    "desktopWidths": [1920, 1280],
+    "mobileCrop": { "left": 780, "top": 0, "width": 1080, "height": 1080 },
+    "mobileWidths": [828, 640]
+  },
+  "screenSoftFocus": {
+    "$comment": "Axis-aligned boxes [x, y, w, h] (1920x1080 source space) over the AI-generated device screens, whose garbled pseudo-text must not read as words. Linearly interpolated between keyframes.",
+    "sigma": 4.2,
+    "feather": 14,
+    "keyframes": [
+      { "frame": 40, "boxes": [[1415, 150, 505, 525], [1150, 370, 170, 395]] },
+      { "frame": 47, "boxes": [[1390, 155, 530, 520], [1130, 370, 175, 395]] },
+      { "frame": 94, "boxes": [[1200, 205, 620, 450], [990, 390, 150, 330]] },
+      { "frame": 141, "boxes": [[1158, 235, 548, 410], [945, 400, 145, 305]] },
+      { "frame": 187, "boxes": [[1158, 240, 532, 405], [940, 400, 140, 305]] }
+    ]
+  },
+  "chapters": [
+    { "id": "storefront", "from": 40, "to": 55 },
+    { "id": "channels", "from": 56, "to": 79 },
+    { "id": "connections", "from": 80, "to": 119 },
+    { "id": "unified-commerce", "from": 120, "to": 187 }
+  ]
+}

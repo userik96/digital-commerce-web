@@ -1,0 +1,86 @@
+{
+  "sourceFrames": {
+    "final": 187,
+    "start": 40
+  },
+  "sets": {
+    "desktop": {
+      "1920.avif": {
+        "src": "/media/hero/v1/poster/desktop-final-1920.avif",
+        "bytes": 26066
+      },
+      "1920.webp": {
+        "src": "/media/hero/v1/poster/desktop-final-1920.webp",
+        "bytes": 44524
+      },
+      "1920.jpg": {
+        "src": "/media/hero/v1/poster/desktop-final-1920.jpg",
+        "bytes": 79617
+      },
+      "1280.avif": {
+        "src": "/media/hero/v1/poster/desktop-final-1280.avif",
+        "bytes": 15601
+      },
+      "1280.webp": {
+        "src": "/media/hero/v1/poster/desktop-final-1280.webp",
+        "bytes": 26288
+      },
+      "1280.jpg": {
+        "src": "/media/hero/v1/poster/desktop-final-1280.jpg",
+        "bytes": 45772
+      }
+    },
+    "desktopStart": {
+      "1920.avif": {
+        "src": "/media/hero/v1/poster/desktop-start-1920.avif",
+        "bytes": 20223
+      },
+      "1920.webp": {
+        "src": "/media/hero/v1/poster/desktop-start-1920.webp",
+        "bytes": 34208
+      },
+      "1920.jpg": {
+        "src": "/media/hero/v1/poster/desktop-start-1920.jpg",
+        "bytes": 61912
+      },
+      "1280.avif": {
+        "src": "/media/hero/v1/poster/desktop-start-1280.avif",
+        "bytes": 12250
+      },
+      "1280.webp": {
+        "src": "/media/hero/v1/poster/desktop-start-1280.webp",
+        "bytes": 19978
+      },
+      "1280.jpg": {
+        "src": "/media/hero/v1/poster/desktop-start-1280.jpg",
+        "bytes": 35322
+      }
+    },
+    "mobile": {
+      "828.avif": {
+        "src": "/media/hero/v1/poster/mobile-final-828.avif",
+        "bytes": 15930
+      },
+      "828.webp": {
+        "src": "/media/hero/v1/poster/mobile-final-828.webp",
+        "bytes": 26586
+      },
+      "828.jpg": {
+        "src": "/media/hero/v1/poster/mobile-final-828.jpg",
+        "bytes": 44706
+      },
+      "640.avif": {
+        "src": "/media/hero/v1/poster/mobile-final-640.avif",
+        "bytes": 11631
+      },
+      "640.webp": {
+        "src": "/media/hero/v1/poster/mobile-final-640.webp",
+        "bytes": 19526
+      },
+      "640.jpg": {
+        "src": "/media/hero/v1/poster/mobile-final-640.jpg",
+        "bytes": 31073
+      }
+    }
+  }
+}

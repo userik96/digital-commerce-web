@@ -1,0 +1,193 @@
+[
+  {
+    "shot": "home",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 283,
+    "consoleErrors": [],
+    "notFound": [
+      "/solutions",
+      "/solutions/ecommerce",
+      "/solutions/omnichannel-retail",
+      "/solutions/payments",
+      "/solutions/flexible-payments",
+      "/solutions/fiscalization",
+      "/solutions/erp-operations",
+      "/solutions/customer-loyalty",
+      "/solutions/integrations-automation",
+      "/shopify",
+      "/services",
+      "/about",
+      "/contact",
+      "/privacy",
+      "/cookies"
+    ]
+  },
+  {
+    "shot": "styleguide",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 263,
+    "consoleErrors": [],
+    "notFound": [
+      "/solutions",
+      "/solutions/ecommerce",
+      "/solutions/omnichannel-retail",
+      "/solutions/payments",
+      "/solutions/flexible-payments",
+      "/solutions/fiscalization",
+      "/solutions/erp-operations",
+      "/solutions/customer-loyalty",
+      "/solutions/integrations-automation",
+      "/shopify",
+      "/services",
+      "/about",
+      "/contact"
+    ]
+  },
+  {
+    "shot": "footer",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 283,
+    "consoleErrors": [],
+    "notFound": [
+      "/solutions",
+      "/solutions/ecommerce",
+      "/solutions/omnichannel-retail",
+      "/solutions/payments",
+      "/solutions/flexible-payments",
+      "/solutions/fiscalization",
+      "/solutions/erp-operations",
+      "/solutions/customer-loyalty",
+      "/solutions/integrations-automation",
+      "/shopify",
+      "/services",
+      "/about",
+      "/contact",
+      "/privacy",
+      "/cookies"
+    ]
+  },
+  {
+    "shot": "404",
+    "viewport": "desktop",
+    "status": 404,
+    "transferKB": 256,
+    "consoleErrors": [],
+    "notFound": [
+      "/solutions",
+      "/solutions/ecommerce",
+      "/solutions/omnichannel-retail",
+      "/solutions/payments",
+      "/solutions/flexible-payments",
+      "/solutions/fiscalization",
+      "/solutions/erp-operations",
+      "/solutions/customer-loyalty",
+      "/solutions/integrations-automation",
+      "/shopify",
+      "/services",
+      "/about",
+      "/contact",
+      "/privacy",
+      "/cookies"
+    ]
+  },
+  {
+    "shot": "solutions-menu-open",
+    "viewport": "desktop",
+    "status": 200,
+    "transferKB": 283,
+    "consoleErrors": [],
+    "notFound": [
+      "/solutions",
+      "/solutions/ecommerce",
+      "/solutions/omnichannel-retail",
+      "/solutions/payments",
+      "/solutions/flexible-payments",
+      "/solutions/fiscalization",
+      "/solutions/erp-operations",
+      "/solutions/customer-loyalty",
+      "/solutions/integrations-automation",
+      "/shopify",
+      "/services",
+      "/about",
+      "/contact",
+      "/privacy",
+      "/cookies"
+    ]
+  },
+  {
+    "shot": "home",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 269,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "styleguide",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 263,
+    "consoleErrors": [],
+    "notFound": []
+  },
+  {
+    "shot": "footer",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 269,
+    "consoleErrors": [],
+    "notFound": [
+      "/solutions/ecommerce",
+      "/solutions",
+      "/solutions/omnichannel-retail",
+      "/solutions/payments",
+      "/solutions/flexible-payments",
+      "/solutions/fiscalization",
+      "/shopify",
+      "/services",
+      "/about",
+      "/solutions/erp-operations",
+      "/solutions/customer-loyalty",
+      "/solutions/integrations-automation",
+      "/contact",
+      "/privacy",
+      "/cookies"
+    ]
+  },
+  {
+    "shot": "404",
+    "viewport": "mobile",
+    "status": 404,
+    "transferKB": 256,
+    "consoleErrors": [],
+    "notFound": [
+      "/solutions",
+      "/contact"
+    ]
+  },
+  {
+    "shot": "mobile-menu-open",
+    "viewport": "mobile",
+    "status": 200,
+    "transferKB": 269,
+    "consoleErrors": [],
+    "notFound": [
+      "/solutions",
+      "/solutions/ecommerce",
+      "/solutions/omnichannel-retail",
+      "/solutions/payments",
+      "/solutions/flexible-payments",
+      "/solutions/fiscalization",
+      "/solutions/erp-operations",
+      "/solutions/customer-loyalty",
+      "/solutions/integrations-automation",
+      "/shopify",
+      "/services",
+      "/about",
+      "/contact"
+    ]
+  }
+]

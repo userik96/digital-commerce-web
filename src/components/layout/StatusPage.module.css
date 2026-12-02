@@ -1,0 +1,17 @@
+.wrap {
+  min-height: calc(100svh - var(--header-h));
+  display: grid;
+  align-items: center;
+  background: var(--dc-gradient-ambient), var(--dc-obsidian);
+}
+.inner { display: grid; gap: var(--space-5); justify-items: start; }
+.title { max-width: 16ch; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-block-start: var(--space-4); }
+.motif { display: flex; align-items: center; margin-block-end: var(--space-5); }
+.node { width: 14px; height: 14px; background: var(--dc-teal); }
+.nodeOff { background: transparent; outline: 1px dashed var(--dc-muted-dark); outline-offset: -1px; }
+.line {
+  width: 96px;
+  height: 0;
+  border-top: 2px dashed var(--dc-border-dark);
+}

@@ -1,0 +1,19 @@
+.skip {
+  position: fixed;
+  top: var(--space-3);
+  left: var(--space-3);
+  z-index: var(--z-skip);
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-btn);
+  background: var(--dc-teal);
+  color: var(--dc-obsidian);
+  font-weight: 700;
+  text-decoration: none;
+  transform: translateY(-200%);
+  transition: transform var(--dur-ui) var(--ease-out);
+}
+.skip:focus-visible {
+  transform: none;
+  outline: 2px solid var(--dc-white);
+  outline-offset: 2px;
+}

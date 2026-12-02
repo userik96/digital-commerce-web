@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "assetVersion": "v1",
+  "source": {
+    "sha256": "c5889cccbd24413c8f8d33455861d69ff261897d7b0be988ceb8e9c45c9fdaba",
+    "durationSeconds": 7.834,
+    "width": 1920,
+    "height": 1080,
+    "averageFps": 24
+  },
+  "poster": {
+    "desktop": "/media/hero/v1/poster/desktop-final-1920.webp",
+    "mobile": "/media/hero/v1/poster/mobile-final-828.webp",
+    "fallback": "/media/hero/v1/poster/desktop-final-1920.jpg"
+  },
+  "variants": [
+    {
+      "id": "desktop",
+      "width": 1600,
+      "height": 900,
+      "totalBytes": 3804872,
+      "frames": [
+        {
+          "index": 0,
+          "src": "/media/hero/v1/frames/d_0000.webp",
+          "bytes": 26728
+        },
+        {
+          "index": 1,
+          "src": "/media/hero/v1/frames/d_0001.webp",
+          "bytes": 26818
+        },
+        {
+          "index": 2,
+          "src": "/media/hero/v1/frames/d_0002.webp",
+          "bytes": 27510
+        },
+        {
+          "index": 3,
+          "src": "/media/hero/v1/frames/d_0003.webp",
+          "bytes": 28376
+        },
+        {
+          "index": 4,
+          "src": "/media/hero/v1/frames/d_0004.webp",
+          "bytes": 28518
+        },
+        {
+          "index": 5,
+          "src": "/media/hero/v1/frames/d_0005.webp",
+          "bytes": 29632
+        },
+        {
+          "index": 6,
+          "src": "/media/hero/v1/frames/d_0006.webp",
+          "bytes": 29504
+        },
+        {
+          "index": 7,
+          "src": "/media/hero/v1/frames/d_0007.webp",
+          "bytes": 29614
+        },
+        {
+          "index": 8,
+          "src": "/media/hero/v1/frames/d_0008.webp",
+          "bytes": 30518
+        },
+        {
+          "index": 9,
+          "src": "/media/hero/v1/frames/d_0009.webp",
+          "bytes": 31736
+        },
+        {
+          "index": 10,
+          "src": "/media/hero/v1/frames/d_0010.webp",
+          "bytes": 30670
+        },
+        {
+          "index": 11,
+          "src": "/media/hero/v1/frames/d_0011.webp",
+          "bytes": 31170
+        },
+        {
+          "index": 12,
+          "src": "/media/hero/v1/frames/d_0012.webp",
+          "bytes": 31512
+        },
+        {
+          "index": 13,
+          "src": "/media/hero/v1/frames/d_0013.webp",
+          "bytes": 31868
+        },
+        {
+          "index": 14,
+          "src": "/media/hero/v1/frames/d_0014.webp",
+          "bytes": 32408
+        },
+        {
+          "index": 15,
+          "src": "/media/hero/v1/frames/d_0015.webp",
+          "bytes": 32992
+        },
+        {
+          "index": 16,
+          "src": "/media/hero/v1/frames/d_0016.webp",
+          "bytes": 32700
+        },
+        {
+          "index": 17,
+          "src": "/media/hero/v1/frames/d_0017.webp",
+          "bytes": 33122
+        },
+        {
+          "index": 18,
+          "src": "/media/hero/v1/frames/d_0018.webp",
+          "bytes": 33914
+        },
+        {
+          "index": 19,
+          "src": "/media/hero/v1/frames/d_0019.webp",
+          "bytes": 33802
+        },
+        {
+          "index": 20,
+          "src": "/media/hero/v1/frames/d_0020.webp",
+          "bytes": 34344
+        },
+        {
+          "index": 21,
+          "src": "/media/hero/v1/frames/d_0021.webp",
+          "bytes": 34890
+        },
+        {
+          "index": 22,
+          "src": "/media/hero/v1/frames/d_0022.webp",
+          "bytes": 34830
+        },
+        {
+          "index": 23,
+          "src": "/media/hero/v1/frames/d_0023.webp",
+          "bytes": 35134
+        },
+        {
+          "index": 24,
+          "src": "/media/hero/v1/frames/d_0024.webp",
+          "bytes": 36124
+        },
+        {
+          "index": 25,
+          "src": "/media/hero/v1/frames/d_0025.webp",
+          "bytes": 35640
+        },
+        {
+          "index": 26,
+          "src": "/media/hero/v1/frames/d_0026.webp",
+          "bytes": 36048
+        },
+        {
+          "index": 27,
+          "src": "/media/hero/v1/frames/d_0027.webp",
+          "bytes": 36764
+        },
+        {
+          "index": 28,
+          "src": "/media/hero/v1/frames/d_0028.webp",
+          "bytes": 36534
+        },
+        {
+          "index": 29,
+          "src": "/media/hero/v1/frames/d_0029.webp",
+          "bytes": 38490
+        },
+        {
+          "index": 30,
+          "src": "/media/hero/v1/frames/d_0030.webp",
+          "bytes": 36754
+        },
+        {
+          "index": 31,
+          "src": "/media/hero/v1/frames/d_0031.webp",
+          "bytes": 36648
+        },
+        {
+          "index": 32,
+          "src": "/media/hero/v1/frames/d_0032.webp",
+          "bytes": 36680
+        },
+        {
+          "index": 33,
+          "src": "/media/hero/v1/frames/d_0033.webp",
+          "bytes": 36596
+        },
+        {
+          "index": 34,
+          "src": "/media/hero/v1/frames/d_0034.webp",
+          "bytes": 36082
+        },
+        {
+          "index": 35,
+          "src": "/media/hero/v1/frames/d_0035.webp",
+          "bytes": 36050
+        },
+        {
+          "index": 36,
+          "src": "/media/hero/v1/frames/d_0036.webp",
+          "bytes": 35740
+        },
+        {
+          "index": 37,
+          "src": "/media/hero/v1/frames/d_0037.webp",
+          "bytes": 35528
+        },
+        {
+          "index": 38,
+          "src": "/media/hero/v1/frames/d_0038.webp",
+          "bytes": 35466
+        },
+        {
+          "index": 39,
+          "src": "/media/hero/v1/frames/d_0039.webp",
+          "bytes": 35560
+        },
+        {
+          "index": 40,
+          "src": "/media/hero/v1/frames/d_0040.webp",
+          "bytes": 35122
+        },
+        {
+          "index": 41,
+          "src": "/media/hero/v1/frames/d_0041.webp",
+          "bytes": 35108
+        },
+        {
+          "index": 42,
+          "src": "/media/hero/v1/frames/d_0042.webp",
+          "bytes": 35132
+        },
+        {
+          "index": 43,
+          "src": "/media/hero/v1/frames/d_0043.webp",
+          "bytes": 34700
+        },
+        {
+          "index": 44,
+          "src": "/media/hero/v1/frames/d_0044.webp",
+          "bytes": 34874
+        },
+        {
+          "index": 45,
+          "src": "/media/hero/v1/frames/d_0045.webp",
+          "bytes": 35136
+        },
+        {
+          "index": 46,
+          "src": "/media/hero/v1/frames/d_0046.webp",
+          "bytes": 34696
+        },
+        {
+          "index": 47,
+          "src": "/media/hero/v1/frames/d_0047.webp",
+          "bytes": 34530
+        },
+        {
+          "index": 48,
+          "src": "/media/hero/v1/frames/d_0048.webp",
+          "bytes": 34530
+        },
+        {
+          "index": 49,
+          "src": "/media/hero/v1/frames/d_0049.webp",
+          "bytes": 34134
+        },
+        {
+          "index": 50,
+          "src": "/media/hero/v1/frames/d_0050.webp",
+          "bytes": 34350
+        },
+        {
+          "index": 51,
+          "src": "/media/hero/v1/frames/d_0051.webp",
+          "bytes": 34552
+        },
+        {
+          "index": 52,
+          "src": "/media/hero/v1/frames/d_0052.webp",
+          "bytes": 34294
+        },
+        {
+          "index": 53,
+          "src": "/media/hero/v1/frames/d_0053.webp",
+          "bytes": 34344
+        },
+        {
+          "index": 54,
+          "src": "/media/hero/v1/frames/d_0054.webp",
+          "bytes": 34684
+        },
+        {
+          "index": 55,
+          "src": "/media/hero/v1/frames/d_0055.webp",
+          "bytes": 34198
+        },
+        {
+          "index": 56,
+          "src": "/media/hero/v1/frames/d_0056.webp",
+          "bytes": 34236
+        },
+        {
+          "index": 57,
+          "src": "/media/hero/v1/frames/d_0057.webp",
+          "bytes": 34216
+        },
+        {
+          "index": 58,
+          "src": "/media/hero/v1/frames/d_0058.webp",
+          "bytes": 33968
+        },
+        {
+          "index": 59,
+          "src": "/media/hero/v1/frames/d_0059.webp",
+          "bytes": 34128
+        },
+        {
+          "index": 60,
+          "src": "/media/hero/v1/frames/d_0060.webp",
+          "bytes": 34182
+        },
+        {
+          "index": 61,
+          "src": "/media/hero/v1/frames/d_0061.webp",
+          "bytes": 34494
+        },
+        {
+          "index": 62,
+          "src": "/media/hero/v1/frames/d_0062.webp",
+          "bytes": 34278
+        },
+        {
+          "index": 63,
+          "src": "/media/hero/v1/frames/d_0063.webp",
+          "bytes": 34154
+        },
+        {
+          "index": 64,
+          "src": "/media/hero/v1/frames/d_0064.webp",
+          "bytes": 34110
+        },
+        {
+          "index": 65,
+          "src": "/media/hero/v1/frames/d_0065.webp",
+          "bytes": 34044
+        },
+        {
+          "index": 66,
+          "src": "/media/hero/v1/frames/d_0066.webp",
+          "bytes": 34070
+        },
+        {
+          "index": 67,
+          "src": "/media/hero/v1/frames/d_0067.webp",
+          "bytes": 33594
+        },
+        {
+          "index": 68,
+          "src": "/media/hero/v1/frames/d_0068.webp",
+          "bytes": 34918
+        },
+        {
+          "index": 69,
+          "src": "/media/hero/v1/frames/d_0069.webp",
+          "bytes": 33830
+        },
+        {
+          "index": 70,
+          "src": "/media/hero/v1/frames/d_0070.webp",
+          "bytes": 33582
+        },
+        {
+          "index": 71,
+          "src": "/media/hero/v1/frames/d_0071.webp",
+          "bytes": 33662
+        },
+        {
+          "index": 72,
+          "src": "/media/hero/v1/frames/d_0072.webp",
+          "bytes": 33538
+        },
+        {
+          "index": 73,
+          "src": "/media/hero/v1/frames/d_0073.webp",
+          "bytes": 34392
+        },
+        {
+          "index": 74,
+          "src": "/media/hero/v1/frames/d_0074.webp",
+          "bytes": 33882
+        },
+        {
+          "index": 75,
+          "src": "/media/hero/v1/frames/d_0075.webp",
+          "bytes": 34082
+        },
+        {
+          "index": 76,
+          "src": "/media/hero/v1/frames/d_0076.webp",
+          "bytes": 34052
+        },
+        {
+          "index": 77,
+          "src": "/media/hero/v1/frames/d_0077.webp",
+          "bytes": 34374
+        },
+        {
+          "index": 78,
+          "src": "/media/hero/v1/frames/d_0078.webp",
+          "bytes": 33738
+        },
+        {
+          "index": 79,
+          "src": "/media/hero/v1/frames/d_0079.webp",
+          "bytes": 34302
+        },
+        {
+          "index": 80,
+          "src": "/media/hero/v1/frames/d_0080.webp",
+          "bytes": 33894
+        },
+        {
+          "index": 81,
+          "src": "/media/hero/v1/frames/d_0081.webp",
+          "bytes": 33906
+        },
+        {
+          "index": 82,
+          "src": "/media/hero/v1/frames/d_0082.webp",
+          "bytes": 33704
+        },
+        {
+          "index": 83,
+          "src": "/media/hero/v1/frames/d_0083.webp",
+          "bytes": 34004
+        },
+        {
+          "index": 84,
+          "src": "/media/hero/v1/frames/d_0084.webp",
+          "bytes": 34378
+        },
+        {
+          "index": 85,
+          "src": "/media/hero/v1/frames/d_0085.webp",
+          "bytes": 34010
+        },
+        {
+          "index": 86,
+          "src": "/media/hero/v1/frames/d_0086.webp",
+          "bytes": 34494
+        },
+        {
+          "index": 87,
+          "src": "/media/hero/v1/frames/d_0087.webp",
+          "bytes": 34492
+        },
+        {
+          "index": 88,
+          "src": "/media/hero/v1/frames/d_0088.webp",
+          "bytes": 34068
+        },
+        {
+          "index": 89,
+          "src": "/media/hero/v1/frames/d_0089.webp",
+          "bytes": 34010
+        },
+        {
+          "index": 90,
+          "src": "/media/hero/v1/frames/d_0090.webp",
+          "bytes": 34044
+        },
+        {
+          "index": 91,
+          "src": "/media/hero/v1/frames/d_0091.webp",
+          "bytes": 34246
+        },
+        {
+          "index": 92,
+          "src": "/media/hero/v1/frames/d_0092.webp",
+          "bytes": 34140
+        },
+        {
+          "index": 93,
+          "src": "/media/hero/v1/frames/d_0093.webp",
+          "bytes": 34218
+        },
+        {
+          "index": 94,
+          "src": "/media/hero/v1/frames/d_0094.webp",
+          "bytes": 34780
+        },
+        {
+          "index": 95,
+          "src": "/media/hero/v1/frames/d_0095.webp",
+          "bytes": 34174
+        },
+        {
+          "index": 96,
+          "src": "/media/hero/v1/frames/d_0096.webp",
+          "bytes": 34060
+        },
+        {
+          "index": 97,
+          "src": "/media/hero/v1/frames/d_0097.webp",
+          "bytes": 34202
+        },
+        {
+          "index": 98,
+          "src": "/media/hero/v1/frames/d_0098.webp",
+          "bytes": 34124
+        },
+        {
+          "index": 99,
+          "src": "/media/hero/v1/frames/d_0099.webp",
+          "bytes": 34138
+        },
+        {
+          "index": 100,
+          "src": "/media/hero/v1/frames/d_0100.webp",
+          "bytes": 34324
+        },
+        {
+          "index": 101,
+          "src": "/media/hero/v1/frames/d_0101.webp",
+          "bytes": 34296
+        },
+        {
+          "index": 102,
+          "src": "/media/hero/v1/frames/d_0102.webp",
+          "bytes": 34930
+        },
+        {
+          "index": 103,
+          "src": "/media/hero/v1/frames/d_0103.webp",
+          "bytes": 34830
+        },
+        {
+          "index": 104,
+          "src": "/media/hero/v1/frames/d_0104.webp",
+          "bytes": 34558
+        },
+        {
+          "index": 105,
+          "src": "/media/hero/v1/frames/d_0105.webp",
+          "bytes": 34968
+        },
+        {
+          "index": 106,
+          "src": "/media/hero/v1/frames/d_0106.webp",
+          "bytes": 34442
+        },
+        {
+          "index": 107,
+          "src": "/media/hero/v1/frames/d_0107.webp",
+          "bytes": 34300
+        },
+        {
+          "index": 108,
+          "src": "/media/hero/v1/frames/d_0108.webp",
+          "bytes": 35068
+        },
+        {
+          "index": 109,
+          "src": "/media/hero/v1/frames/d_0109.webp",
+          "bytes": 34926
+        },
+        {
+          "index": 110,
+          "src": "/media/hero/v1/frames/d_0110.webp",
+          "bytes": 34956
+        },
+        {
+          "index": 111,
+          "src": "/media/hero/v1/frames/d_0111.webp",
+          "bytes": 34964
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "storefront",
+      "from": 0,
+      "to": 11
+    },
+    {
+      "id": "channels",
+      "from": 12,
+      "to": 29
+    },
+    {
+      "id": "connections",
+      "from": 30,
+      "to": 60
+    },
+    {
+      "id": "unified-commerce",
+      "from": 61,
+      "to": 111
+    }
+  ]
+}

@@ -1,2 +1,159 @@
-/* Design tokens: colours, fonts, spacing */
-:root {}
+@import './tokens.css';
+
+/* ---------- Themes: every section declares data-theme="dark" | "light" ---------- */
+:root,
+[data-theme='dark'] {
+  --bg: var(--dc-obsidian);
+  --surface: var(--dc-carbon);
+  --surface-raised: var(--dc-graphite);
+  --fg: var(--dc-white);
+  --fg-muted: var(--dc-muted-dark);
+  --border: var(--dc-border-dark);
+  --accent: var(--dc-teal);          /* text-safe on dark (12:1) */
+  --accent-strong: var(--dc-teal);
+  --on-accent: var(--dc-obsidian);
+  --focus: var(--dc-teal);
+  --error: var(--dc-error-dark);
+  --link: var(--dc-teal);
+  --shadow: var(--shadow-dark);
+  color-scheme: dark;
+}
+[data-theme='light'] {
+  --bg: var(--dc-porcelain);
+  --surface: var(--dc-white);
+  --surface-raised: var(--dc-white);
+  --fg: var(--dc-ink);
+  --fg-muted: var(--dc-muted-light);
+  --border: var(--dc-border-light);
+  --accent: var(--dc-deep-teal);     /* bright teal is banned for text/UI on light */
+  --accent-strong: var(--dc-teal);   /* decorative fills only */
+  --on-accent: var(--dc-obsidian);
+  --focus: var(--dc-deep-teal);
+  --error: var(--dc-error-light);
+  --link: var(--dc-deep-teal);
+  --shadow: var(--shadow-light);
+  color-scheme: light;
+}
+[data-theme] { background-color: var(--bg); color: var(--fg); }
+
+/* ---------- Reset (minimal) ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header-h) + var(--space-4)); /* anchors clear the sticky header */
+  hanging-punctuation: first last;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-motion='reduce']) { scroll-behavior: smooth; }
+}
+body {
+  min-height: 100svh;
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  background: var(--dc-obsidian);
+  color: var(--dc-white);
+  overflow-x: clip;
+}
+img, picture, svg, video, canvas { display: block; max-width: 100%; }
+img, video { height: auto; }
+input, button, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+p, li, dd { text-wrap: pretty; overflow-wrap: break-word; }
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: var(--lh-heading);
+  letter-spacing: var(--tracking-heading);
+  text-wrap: balance;
+}
+ul[role='list'], ol[role='list'] { list-style: none; padding: 0; }
+
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+::selection { background: var(--dc-teal); color: var(--dc-obsidian); }
+
+/* ---------- Layout primitives ---------- */
+.container {
+  width: 100%;
+  max-width: calc(var(--container) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right));
+}
+.section { padding-block: var(--section-pad); position: relative; }
+.grid {
+  display: grid;
+  gap: var(--grid-gap);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (min-width: 48rem) { .grid { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .grid { grid-template-columns: repeat(12, minmax(0, 1fr)); } }
+
+/* ---------- Type utilities ---------- */
+.t-hero {
+  font-size: var(--fs-hero);
+  line-height: var(--lh-hero);
+  letter-spacing: var(--tracking-hero);
+  font-weight: 800;
+}
+.t-display {
+  font-size: var(--fs-display);
+  line-height: var(--lh-display);
+  letter-spacing: var(--tracking-display);
+  font-weight: 700;
+}
+.t-h3 { font-size: var(--fs-h3); line-height: 1.2; font-weight: 700; }
+.t-lead { font-size: var(--fs-lead); line-height: 1.5; color: var(--fg-muted); max-width: 40rem; }
+.t-muted { color: var(--fg-muted); }
+.t-label {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  font-weight: 500;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+.measure { max-width: var(--measure); }
+
+/* Eyebrow with the logo's square-dot motif */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75em;
+  color: var(--fg-muted);
+}
+.eyebrow::before {
+  content: '';
+  inline-size: 0.625em;
+  block-size: 0.625em;
+  background: var(--accent-strong);
+  flex: none;
+}
+
+.visually-hidden:not(:focus):not(:active) {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Scroll lock while the mobile menu is open */
+html.has-modal { overflow: hidden; }
+
+@media (forced-colors: active) {
+  .eyebrow::before { background: CanvasText; }
+}
