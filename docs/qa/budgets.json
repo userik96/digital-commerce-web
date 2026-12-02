@@ -1,0 +1,89 @@
+{
+  "budgets": {
+    "totalKB": 1200,
+    "jsKB": 200,
+    "cssKB": 50,
+    "fontKB": 160
+  },
+  "measured": "2026-12-02T21:20:09.902Z",
+  "rows": [
+    {
+      "viewport": "mobile",
+      "route": "/",
+      "totalKB": 351,
+      "jsKB": 168,
+      "cssKB": 0,
+      "fontKB": 88,
+      "imageKB": 16,
+      "framesKB": 0,
+      "deferredJsKB": 0,
+      "otherKB": 79,
+      "pass": true
+    },
+    {
+      "viewport": "mobile",
+      "route": "/solutions/payments",
+      "totalKB": 344,
+      "jsKB": 157,
+      "cssKB": 0,
+      "fontKB": 103,
+      "imageKB": 3,
+      "framesKB": 0,
+      "deferredJsKB": 16,
+      "otherKB": 80,
+      "pass": true
+    },
+    {
+      "viewport": "mobile",
+      "route": "/contact",
+      "totalKB": 321,
+      "jsKB": 160,
+      "cssKB": 0,
+      "fontKB": 88,
+      "imageKB": 3,
+      "framesKB": 0,
+      "deferredJsKB": 12,
+      "otherKB": 69,
+      "pass": true
+    },
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "totalKB": 456,
+      "jsKB": 168,
+      "cssKB": 0,
+      "fontKB": 103,
+      "imageKB": 30,
+      "framesKB": 250,
+      "deferredJsKB": 52,
+      "otherKB": 155,
+      "pass": true
+    },
+    {
+      "viewport": "desktop",
+      "route": "/solutions/payments",
+      "totalKB": 409,
+      "jsKB": 157,
+      "cssKB": 0,
+      "fontKB": 103,
+      "imageKB": 3,
+      "framesKB": 0,
+      "deferredJsKB": 16,
+      "otherKB": 145,
+      "pass": true
+    },
+    {
+      "viewport": "desktop",
+      "route": "/contact",
+      "totalKB": 394,
+      "jsKB": 160,
+      "cssKB": 0,
+      "fontKB": 88,
+      "imageKB": 3,
+      "framesKB": 0,
+      "deferredJsKB": 13,
+      "otherKB": 142,
+      "pass": true
+    }
+  ]
+}

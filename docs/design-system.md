@@ -2,7 +2,7 @@
 
 Source of truth for values: [`src/styles/tokens.css`](../src/styles/tokens.css). Live board (preview
 only): `/styleguide`. Contrast numbers: [`docs/media/contrast.md`](media/contrast.md), produced by
-`node scripts/contrast.mjs`.
+`node scripts/qa/contrast.mjs`.
 
 ## 1. Art direction (one page)
 **Concept.** Commerce in motion: separate devices and systems become one connected composition.

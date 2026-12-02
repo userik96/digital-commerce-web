@@ -3,7 +3,7 @@
  * Hero media pipeline (spec §7.2–7.4).
  * Reads the git-ignored master video, derives posters + a WebP frame sequence into
  * public/media/hero/<assetVersion>/ and generates manifest.json FROM THE REAL OUTPUTS.
- * Never hand-edit the manifest; change scripts/hero.config.json and re-run.
+ * Never hand-edit the manifest; change scripts/media/hero.config.json and re-run.
  *
  *   npm run media:hero            build
  *   npm run media:hero -- --check validate an existing manifest only
@@ -18,8 +18,8 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
 const require = createRequire(import.meta.url);
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const cfg = JSON.parse(readFileSync(path.join(ROOT, 'scripts/hero.config.json'), 'utf8'));
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
+const cfg = JSON.parse(readFileSync(path.join(ROOT, 'scripts/media/hero.config.json'), 'utf8'));
 const OUT = path.join(ROOT, 'public/media/hero', cfg.assetVersion);
 const PUBLIC_BASE = `/media/hero/${cfg.assetVersion}`;
 

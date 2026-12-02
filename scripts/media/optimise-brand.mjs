@@ -10,7 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const pairs = [
   ['public/brand/logo/digital-commerce-logo-dark-transparent.svg', 'public/brand/web/logo-on-dark.svg'],
   ['public/brand/logo/digital-commerce-logo-light-transparent.svg', 'public/brand/web/logo-on-light.svg'],

@@ -68,7 +68,7 @@
 .dot { fill: var(--dc-teal); }
 .core { fill: var(--dc-teal); }
 @media (prefers-reduced-motion: no-preference) {
-  :root:not([data-motion='reduce']) .spoke { animation: spoke 3s linear infinite; }
+  :root:not([data-motion='reduce']) .spoke { animation: spoke 3s linear 3; }
 }
 @keyframes spoke { to { stroke-dashoffset: -5.2; } }
 @media (max-width: 47.99rem) {

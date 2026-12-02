@@ -1,12 +1,12 @@
 // Generates the default Open Graph image (1200×630) from the production logo vector.
 // Colours are read from src/styles/tokens.css so the image can never drift from the palette.
-// Usage: node scripts/build-og.mjs   → public/og/default.png
+// Usage: node scripts/media/build-og.mjs   → public/og/default.png
 import { mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const tokens = readFileSync(join(ROOT, 'src/styles/tokens.css'), 'utf8');
 const token = (name) => {
   const m = tokens.match(new RegExp(`--${name}:[ ]*(#[0-9a-fA-F]{6})`));

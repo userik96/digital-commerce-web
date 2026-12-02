@@ -1,0 +1,30 @@
+# CI: runs on every push / PR once the repo exists on GitHub. Local file only until the owner creates the repo.
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      INQUIRY_DELIVERY: mock
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run media:hero:check
+      - run: npm run verify
+      - run: npx playwright install --with-deps chromium
+      - name: e2e (Playwright starts the production server on :3100)
+        run: npm run test:e2e
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: playwright-report/

@@ -3,10 +3,10 @@
 | ID | Asset | Location | Source / creator | Licence / rights | Status | Checksum / size |
 |---|---|---|---|---|---|---|
 | B01 | Wordmark, dark/light, ±transparent (SVG + PNG) | `public/brand/logo/` (originals, unchanged) | Owner-supplied. Embedded C2PA manifest states *"Claude provided this file at the request of a user and may have created or modified the file contents"* | Owner's mark | **Approved by owner (master prompt §1)**; owner to confirm it matches the official mark | 15.3 KB each SVG |
-| B01w | Web copies `logo-on-dark.svg`, `logo-on-light.svg` | `public/brand/web/` | Derived by `scripts/optimise-brand.mjs`: C2PA metadata stripped, viewBox trimmed to glyphs (`32 -2 3124 1271`) | As B01 | In use (header, footer, status) | 7.6 KB each |
+| B01w | Web copies `logo-on-dark.svg`, `logo-on-light.svg` | `public/brand/web/` | Derived by `scripts/media/optimise-brand.mjs`: C2PA metadata stripped, viewBox trimmed to glyphs (`32 -2 3124 1271`) | As B01 | In use (header, footer, status) | 7.6 KB each |
 | B02 | "dc" mark, favicons, app icons, webmanifest | `public/brand/mark/`, `public/` root | Owner-supplied | Owner's mark | In use (favicon.svg/ico/png, apple-touch, manifest) | — |
 | V01 | Hero master video | `assets-master/video/hero-master.mp4` (**git-ignored**; moved from `public/video/hero-scroll.mp4`) | Owner-supplied; container tag `encoder: Google` (consistent with a Google/Veo generation — not confirmed) | **Owner to confirm rights**, incl. storefront imagery on screens (spec §7.2 step 4) | Inspected 2026-12-02 | sha256 `c5889cccbd24413c8f8d33455861d69ff261897d7b0be988ceb8e9c45c9fdaba`, 3,037,115 B |
-| P01 | Hero posters: desktop final (1920/1280), desktop start (1920/1280), mobile square crop (828/640) — AVIF/WebP/JPEG | `public/media/hero/v1/poster/` | Derived from V01 by `scripts/build-hero.mjs` (frames 187 / 40; mobile crop x780 y0 1080²); screen soft-focus applied | As V01 | In use (static hero) | desktop-final 1920: AVIF 25 KB · WebP 43 KB · JPEG 78 KB; mobile 828: AVIF 16 KB · WebP 26 KB · JPEG 44 KB (budgets 300 / 180 KB) |
+| P01 | Hero posters: desktop final (1920/1280), desktop start (1920/1280), mobile square crop (828/640) — AVIF/WebP/JPEG | `public/media/hero/v1/poster/` | Derived from V01 by `scripts/media/build-hero.mjs` (frames 187 / 40; mobile crop x780 y0 1080²); screen soft-focus applied | As V01 | In use (static hero) | desktop-final 1920: AVIF 25 KB · WebP 43 KB · JPEG 78 KB; mobile 828: AVIF 16 KB · WebP 26 KB · JPEG 44 KB (budgets 300 / 180 KB) |
 | V01s | Desktop scroll sequence | `public/media/hero/v1/frames/` + generated `manifest.json` | Derived from V01, source frames 40–187, 112 evenly sampled, 1600×900 WebP q74 | As V01 | Built; wired in Phase 4 | **3.63 MiB** total (budget ≤10 MB, target ≤6 MB), max frame 38 KB |
 | V02–V04 | Additional videos | — | Not created | — | Not required (SVG ecosystem replaces V02) | — |
 | I01–I09 | Solution imagery | — | Higgsfield briefs in Phase 4 | Pending approval | Neutral SVG fallbacks in Phase 2 | — |
@@ -36,7 +36,7 @@ AAC LC audio track present (discarded in derivatives); bitrate 2.94 Mb/s; 2 keyf
 - **Crop safety:** desktop left 40% is clean dark background in all frames ≥40 → copy safe area OK.
   Portrait 9:16 crop would cut the devices (span ≈ x 780–1920) → mobile uses a **square crop** of
   the final frame with copy above (spec §7.2 step 5).
-- **Trim / chapters (DEFAULT, editable in `scripts/hero.config.json`):** sequence starts at source
+- **Trim / chapters (DEFAULT, editable in `scripts/media/hero.config.json`):** sequence starts at source
   frame 40 (frames 0–39 are near-black motion blur — a poor first canvas frame). Chapters by
   manifest index: storefront 0–11, channels 12–29, connections 30–60, unified-commerce 61–111.
 - **Rights:** not established by inspection — owner confirmation required before production.

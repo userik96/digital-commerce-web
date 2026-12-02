@@ -1,6 +1,6 @@
 'use client';
 import { useSyncExternalStore } from 'react';
-import { isMotionReduced, subscribeMotion, systemPrefersReduced, userPrefersReduced } from './motion';
+import { isMotionReduced, subscribeMotion, systemPrefersReduced, userPrefersReduced } from '@/lib/motion';
 
 /** Effective reduced-motion flag. Server snapshot = true (static first; enhance after hydrate). */
 export function useReducedMotion(): boolean {

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Verifies the hero sequence in a real browser: eligibility, frame budget, scroll scrub, fallbacks.
-//   node scripts/check-hero.mjs [outDir] [baseUrl]
+//   node scripts/qa/check-hero.mjs [outDir] [baseUrl]
 import { chromium } from '@playwright/test';
 import { mkdirSync } from 'node:fs';
 const out = process.argv[2] ?? 'docs/screenshots/phase4';

@@ -73,7 +73,8 @@ h1, h2, h3, h4 {
   letter-spacing: var(--tracking-heading);
   text-wrap: balance;
 }
-ul[role='list'], ol[role='list'] { list-style: none; padding: 0; }
+/* :where() keeps the reset at zero specificity so component modules always win (D46). */
+:where(ul[role='list'], ol[role='list']) { list-style: none; padding: 0; }
 
 a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 a:hover { text-decoration-thickness: 2px; }
@@ -172,4 +173,12 @@ html.has-modal { overflow: hidden; }
       animation-range: entry 0% entry 55%;
     }
   }
+}
+
+/* ---------- Rendering performance ----------
+ * Sections after the first skip style/layout/paint until near the viewport. They stay in the
+ * accessibility tree and find-in-page; `auto` remembers the real size once rendered (no CLS). */
+main > section.section ~ section.section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
 }

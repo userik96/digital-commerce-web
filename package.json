@@ -14,9 +14,16 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "media:probe": "node scripts/probe-video.mjs",
-    "media:hero": "node scripts/build-hero.mjs",
-    "media:og": "node scripts/build-og.mjs"
+    "verify": "npm run typecheck && npm run lint && npm run test && npm run build",
+    "media:hero": "node scripts/media/build-hero.mjs",
+    "media:hero:check": "node scripts/media/build-hero.mjs --check",
+    "media:og": "node scripts/media/build-og.mjs",
+    "media:brand": "node scripts/media/optimise-brand.mjs",
+    "qa:overflow": "node scripts/qa/check-overflow.mjs",
+    "qa:hero": "node scripts/qa/check-hero.mjs",
+    "qa:budgets": "node scripts/qa/check-budgets.mjs",
+    "qa:screens": "node scripts/qa/screenshots.mjs",
+    "qa:contrast": "node scripts/qa/contrast.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.0",

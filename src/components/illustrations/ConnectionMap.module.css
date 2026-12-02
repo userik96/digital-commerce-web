@@ -14,7 +14,7 @@
   opacity: 0.55;
 }
 @media (prefers-reduced-motion: no-preference) {
-  :root:not([data-motion='reduce']) .line { animation: flow 2.4s linear infinite; }
+  :root:not([data-motion='reduce']) .line { animation: flow 2.4s linear 3; }
 }
 @keyframes flow { to { stroke-dashoffset: -14; } }
 

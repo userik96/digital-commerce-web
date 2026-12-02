@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Review screenshots + quick health signals for a STOP report.
- *   node scripts/screenshots.mjs <outDir> [baseUrl]
+ *   node scripts/qa/screenshots.mjs <outDir> [baseUrl]
  * Records console errors and per-page transfer (cache disabled) to <outDir>/report.json.
  */
 import { chromium } from '@playwright/test';
@@ -49,6 +49,7 @@ for (const [vpName, viewport] of Object.entries(viewports)) {
     await cdp.send('Network.setCacheDisabled', { cacheDisabled: true });
     cdp.on('Network.loadingFinished', (e) => { bytes += e.encodedDataLength; });
     const res = await page.goto(base + s.url, { waitUntil: 'load' });
+    await page.addStyleTag({ content: 'main > section { content-visibility: visible !important; }' }); // content-visibility:auto skips off-screen painting/layout; force it so captures and checks see every section
     await page.waitForTimeout(700);
     await page.evaluate(() => document.fonts.ready);
     if (s.action) { await s.action(page); await page.waitForTimeout(400); }

@@ -3,7 +3,7 @@ import { useRef } from 'react';
 import { Button } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
 import { simulatorCopy as copy, simulatorFixture as F, simulatorSteps, type Channel } from '@/content/catalog/simulator';
-import { useReducedMotion } from '@/lib/useReducedMotion';
+import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { deriveFixture, formatPrice, stepState, STEP_COUNT } from './machine';
 import { SneakerIllustration } from './SneakerIllustration';
 import { useSimulator } from './useSimulator';
@@ -61,8 +61,9 @@ export function CommerceSimulator() {
           </dl>
 
           <div className={styles.controls}>
-            {state.status === 'idle' ? (
-              <Button ref={placeRef} size="lg" icon="arrow-right" onClick={() => dispatch({ type: 'START' })}>{copy.place}</Button>
+            {/* Place stays in the same slot (aria-disabled while running) so a double-click can never hit Pause. */}
+            {state.status !== 'complete' ? (
+              <Button ref={placeRef} size="lg" icon="arrow-right" aria-disabled={running || undefined} onClick={() => dispatch({ type: 'START' })}>{copy.place}</Button>
             ) : null}
             {state.status === 'running' ? <Button variant="secondary" onClick={pause}>{copy.pause}</Button> : null}
             {state.status === 'paused' ? <Button onClick={() => dispatch({ type: 'RESUME' })}>{copy.resume}</Button> : null}

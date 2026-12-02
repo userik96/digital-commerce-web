@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useRef, useSyncExternalStore } from 'react';
-import { useReducedMotion } from '@/lib/useReducedMotion';
+import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { createFrameCache } from './sequence/frameCache';
 import { backingSize, chapterAt, coverRect, frameForProgress, type Chapter } from './sequence/geometry';
 import styles from './Hero.module.css';
