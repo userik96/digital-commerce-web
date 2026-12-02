@@ -1,5 +1,5 @@
 'use client';
-import { errorCopy } from '@/content/copy';
+import { errorCopy } from '@/content/ui';
 import '@/styles/global.css';
 
 /** Last-resort boundary when the root layout itself fails. Kept dependency-free. */

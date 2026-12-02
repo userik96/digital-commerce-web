@@ -2,7 +2,7 @@
 import { useEffect } from 'react';
 import { StatusPage } from '@/components/layout/StatusPage';
 import { Button, ButtonLink } from '@/components/ui/Button';
-import { errorCopy } from '@/content/copy';
+import { errorCopy } from '@/content/ui';
 
 /**
  * Route-level error boundary (spec §6.7). Retrying re-renders the segment only; form drafts

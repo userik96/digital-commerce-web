@@ -1,0 +1,9 @@
+.layout { display: grid; gap: var(--space-8); }
+@media (min-width: 64rem) { .layout { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--space-9); align-items: start; } }
+.aside { display: grid; gap: var(--space-7); }
+@media (min-width: 64rem) { .aside { position: sticky; top: calc(var(--header-h) + var(--space-6)); } }
+.aside h2 { margin-block-end: var(--space-4); }
+.steps { display: grid; gap: var(--space-4); }
+.steps li { display: grid; grid-template-columns: 2.5rem 1fr; gap: var(--space-2); color: var(--fg-muted); }
+.steps :global(.t-label) { color: var(--accent); padding-block-start: 0.3em; }
+.methods { display: grid; gap: var(--space-2); }

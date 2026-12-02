@@ -3,7 +3,9 @@ import type { ReactNode } from 'react';
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
 import { SkipLink } from '@/components/layout/SkipLink';
-import { siteMeta } from '@/content/copy';
+import { JsonLd } from '@/components/seo/JsonLd';
+import { brandAssets, site } from '@/content/site';
+import { siteMeta } from '@/content/meta';
 import { canonicalOrigin } from '@/lib/config';
 import { fontVariables } from '@/lib/fonts';
 import { pageMetadata } from '@/lib/metadata';
@@ -43,6 +45,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <script dangerouslySetInnerHTML={{ __html: MOTION_BOOT_SCRIPT }} />
       </head>
       <body>
+        {canonicalOrigin ? (
+          // Organization: only verified facts (name, URL, logo). No address, phone or socials until confirmed.
+          <JsonLd data={{ '@context': 'https://schema.org', '@type': 'Organization', name: site.brandName, url: canonicalOrigin.href, logo: new URL(brandAssets.logoOnLight.src, canonicalOrigin).href }} />
+        ) : null}
         <SkipLink />
         <Header />
         <main id="main" tabIndex={-1}>

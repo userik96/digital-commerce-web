@@ -24,3 +24,9 @@ export const isPreview = process.env.PREVIEW_MODE === 'true';
  */
 export const allowIndexing =
   canonicalOrigin !== null && !isPreview && (process.env.VERCEL_ENV ? process.env.VERCEL_ENV === 'production' : process.env.NODE_ENV === 'production');
+
+/**
+ * Inquiry delivery mode. `mock` is for local/preview only; next.config.ts refuses to build a
+ * Vercel production deployment with mock delivery (spec §11.2). Unknown values => mock.
+ */
+export const inquiryDeliveryMode: 'mock' | 'resend' = process.env.INQUIRY_DELIVERY === 'resend' ? 'resend' : 'mock';

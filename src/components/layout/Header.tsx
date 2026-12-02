@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Logo } from '@/components/brand/Logo';
-import { ui } from '@/content/copy';
+import { ui } from '@/content/ui';
 import { headerCta, primaryNav, solutionsNav } from '@/content/navigation';
 import { isPreview } from '@/lib/config';
 import { DesktopNav } from './DesktopNav';

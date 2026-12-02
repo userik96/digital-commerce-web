@@ -1,5 +1,5 @@
 /** Primary navigation (spec §4). Derived from the catalog — no duplicated labels. */
-import { solutionGroups, solutionHref, solutions, type SolutionGroupId } from './solutions';
+import { solutionGroups, solutionHref, solutions, type SolutionGroupId } from './catalog/solutions';
 
 export type NavLink = { label: string; href: string; description?: string };
 

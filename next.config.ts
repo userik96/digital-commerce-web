@@ -11,6 +11,22 @@ const securityHeaders = [
   { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()' },
 ];
 
+/**
+ * Release guard (spec §11.2): a Vercel production build with mock inquiry delivery must fail,
+ * so a launch can never silently drop inquiries.
+ */
+if (process.env.VERCEL_ENV === 'production' && process.env.INQUIRY_DELIVERY !== 'resend') {
+  throw new Error('INQUIRY_DELIVERY must be "resend" for production builds (mock delivery is preview-only).');
+}
+
+/**
+ * Release guard (spec §11.2): a Vercel production build with mock inquiry delivery fails, so a
+ * launch can never silently drop inquiries.
+ */
+if (process.env.VERCEL_ENV === 'production' && process.env.INQUIRY_DELIVERY !== 'resend') {
+  throw new Error('INQUIRY_DELIVERY must be "resend" for production builds (mock delivery is preview-only).');
+}
+
 const config: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,

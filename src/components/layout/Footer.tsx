@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { Logo } from '@/components/brand/Logo';
 import { MotionToggle } from '@/components/motion/MotionToggle';
 import { Icon } from '@/components/ui/Icon';
-import { footerCopy, ui } from '@/content/copy';
+import { footerCopy, ui } from '@/content/ui';
 import { footerNav } from '@/content/navigation';
 import { site } from '@/content/site';
 import { CurrentYear } from './CurrentYear';

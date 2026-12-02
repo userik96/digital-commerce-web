@@ -1,0 +1,3 @@
+.h2 { margin-block: var(--space-4) var(--space-7); max-width: 18ch; }
+.note { margin-block-start: var(--space-6); font-size: var(--fs-small); color: var(--fg-muted); }
+.process { border-top: 1px solid var(--border); }

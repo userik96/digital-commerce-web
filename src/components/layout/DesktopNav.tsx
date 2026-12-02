@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useId, useRef, useState, type FocusEvent, type KeyboardEvent } from 'react';
 import { ButtonLink } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
-import { ui } from '@/content/copy';
+import { ui } from '@/content/ui';
 import type { NavLink, solutionsNav as SolutionsNavType } from '@/content/navigation';
 import styles from './Header.module.css';
 

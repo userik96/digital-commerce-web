@@ -1,0 +1,18 @@
+.page { padding-block-start: calc(var(--section-pad) * 0.8); }
+.inner { display: grid; gap: var(--space-5); max-width: calc(48rem + var(--gutter) * 2); }
+.banner {
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-btn);
+  border: 1px solid var(--dc-deep-teal);
+  background: color-mix(in srgb, var(--dc-teal) 10%, var(--surface));
+  font-weight: 600;
+}
+.body { display: grid; gap: var(--space-6); margin-block-start: var(--space-5); }
+.body h2 { font-size: var(--fs-h3); margin-block-end: var(--space-3); }
+.body p + p { margin-block-start: var(--space-3); }
+.body p { color: var(--fg); max-width: var(--measure); }
+.body table { width: 100%; border-collapse: collapse; font-size: var(--fs-small); }
+.body caption { text-align: start; font-weight: 600; margin-block-end: var(--space-3); }
+.body th, .body td { text-align: start; vertical-align: top; padding: var(--space-3); border-bottom: 1px solid var(--border); }
+.body th { font-family: var(--font-mono); font-size: var(--fs-label); text-transform: uppercase; letter-spacing: 0.06em; color: var(--fg-muted); font-weight: 500; }
+.tableWrap { overflow-x: auto; }

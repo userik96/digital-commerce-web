@@ -1,6 +1,6 @@
 'use client';
 import { useId } from 'react';
-import { ui } from '@/content/copy';
+import { ui } from '@/content/ui';
 import { setUserReducedMotion } from '@/lib/motion';
 import { useMotionSources } from '@/lib/useReducedMotion';
 import styles from './MotionToggle.module.css';

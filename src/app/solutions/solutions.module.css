@@ -1,0 +1,14 @@
+.groups { display: grid; gap: var(--space-8); }
+.group { display: grid; gap: var(--space-5); }
+.groupTitle { color: var(--fg-muted); }
+.grid { display: grid; gap: var(--grid-gap); grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+.grid > * { height: 100%; }
+.builder {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-4);
+  padding: clamp(var(--space-6), 4vw, var(--space-8));
+  border-radius: var(--radius-lg);
+  border: 1px dashed color-mix(in srgb, var(--accent) 50%, var(--border));
+  background: var(--surface);
+}

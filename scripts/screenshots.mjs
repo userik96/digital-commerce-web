@@ -18,7 +18,10 @@ for (let i = 0; i < 60; i++) {
 }
 
 const viewports = { desktop: { width: 1440, height: 900 }, mobile: { width: 390, height: 844 } };
-const shots = [
+// SHOTS=pages captures every route full-page (reduced motion so scroll reveals are settled).
+const pageRoutes = ['/', '/solutions', '/solutions/payments', '/shopify', '/services', '/about', '/contact', '/contact/thank-you', '/privacy', '/cookies'];
+const pageShots = pageRoutes.map((url) => ({ name: 'page' + (url === '/' ? '-home' : url.replaceAll('/', '-')), url, full: true, reduced: true }));
+const defaultShots = [
   { name: 'home', url: '/', full: false },
   { name: 'styleguide', url: '/styleguide', full: true },
   { name: 'footer', url: '/', full: false, action: async (p) => p.evaluate(() => window.scrollTo(0, document.body.scrollHeight)) },
@@ -26,13 +29,14 @@ const shots = [
   { name: 'solutions-menu-open', url: '/', only: 'desktop', action: async (p) => p.getByRole('button', { name: 'Solutions menu' }).click() },
   { name: 'mobile-menu-open', url: '/', only: 'mobile', action: async (p) => p.getByRole('button', { name: 'Menu' }).click() },
 ];
+const shots = process.env.SHOTS === 'pages' ? pageShots : defaultShots;
 
 const browser = await chromium.launch();
 const report = [];
 for (const [vpName, viewport] of Object.entries(viewports)) {
   for (const s of shots) {
     if (s.only && s.only !== vpName) continue;
-    const ctx = await browser.newContext({ viewport, deviceScaleFactor: 1, reducedMotion: 'no-preference' });
+    const ctx = await browser.newContext({ viewport, deviceScaleFactor: 1, reducedMotion: s.reduced ? 'reduce' : 'no-preference' });
     const page = await ctx.newPage();
     const errors = [];
     let bytes = 0;

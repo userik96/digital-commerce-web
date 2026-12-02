@@ -1,4 +1,4 @@
-import { ui } from '@/content/copy';
+import { ui } from '@/content/ui';
 import styles from './SkipLink.module.css';
 
 export function SkipLink() {

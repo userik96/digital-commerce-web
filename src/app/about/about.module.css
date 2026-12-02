@@ -1,0 +1,17 @@
+.approach { display: grid; gap: var(--space-6); }
+@media (min-width: 64rem) { .approach { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-9); } }
+.prose { display: grid; gap: var(--space-5); font-size: var(--fs-lead); line-height: 1.55; max-width: 40rem; }
+.h2 { margin-block-end: var(--space-7); max-width: 18ch; }
+.principles { display: grid; gap: var(--grid-gap); }
+@media (min-width: 48rem) { .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .principles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.principles li {
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-5);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+}
+.index { color: var(--accent); }

@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Logo } from '@/components/brand/Logo';
 import { ButtonLink } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
-import { ui } from '@/content/copy';
+import { ui } from '@/content/ui';
 import type { NavLink, solutionsNav as SolutionsNavType } from '@/content/navigation';
 import styles from './Header.module.css';
 

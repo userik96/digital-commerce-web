@@ -1,6 +1,6 @@
 import { StatusPage } from '@/components/layout/StatusPage';
 import { ButtonLink } from '@/components/ui/Button';
-import { notFoundCopy } from '@/content/copy';
+import { notFoundCopy } from '@/content/ui';
 import { pageMetadata } from '@/lib/metadata';
 
 export const metadata = pageMetadata({ title: 'Page not found', path: '/404', noindex: true });

@@ -30,3 +30,15 @@ export const heroPoster = {
   },
   manifest: '/media/hero/v1/manifest.json',
 } as const;
+
+/**
+ * Device still for the homepage Shopify section (§04): the square "final" crop of the hero
+ * sequence, reused until approved Higgsfield imagery replaces it (docs/image-briefs.md, IMG-02).
+ */
+export const shopifyVisual = {
+  width: 828,
+  height: 828,
+  avif: `${src('mobile', '640.avif')} 640w, ${src('mobile', '828.avif')} 828w`,
+  webp: `${src('mobile', '640.webp')} 640w, ${src('mobile', '828.webp')} 828w`,
+  jpg: src('mobile', '828.jpg'),
+} as const;

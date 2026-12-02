@@ -1,0 +1,37 @@
+.grid { display: grid; gap: var(--grid-gap); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 48rem) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.card {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+  padding: clamp(var(--space-5), 2.5vw, var(--space-6));
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.card::before {
+  content: '';
+  position: absolute;
+  left: clamp(var(--space-5), 2.5vw, var(--space-6));
+  top: 0;
+  width: 2.5rem;
+  height: 2px;
+  background: var(--dc-gradient-brand);
+}
+.index { color: var(--accent); }
+.title { font-size: var(--fs-h3); }
+.summary { color: var(--fg-muted); }
+.details { display: grid; gap: var(--space-2); padding-inline-start: 1.1em; color: var(--fg); font-size: var(--fs-small); }
+.details li::marker { color: var(--accent); }
+.output {
+  display: grid;
+  gap: var(--space-1);
+  margin-block-start: var(--space-2);
+  padding-block-start: var(--space-4);
+  border-top: 1px solid var(--border);
+  font-weight: 600;
+}
+.output .t-label, .output :global(.t-label) { color: var(--fg-muted); font-weight: 500; }

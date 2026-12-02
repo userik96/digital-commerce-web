@@ -157,3 +157,19 @@ html.has-modal { overflow: hidden; }
 @media (forced-colors: active) {
   .eyebrow::before { background: CanvasText; }
 }
+
+/* ---------- Scroll reveals (CSS-only, progressive enhancement, spec §3.3) ----------
+ * Only where scroll-driven animations are supported AND motion is allowed. Content is fully
+ * visible otherwise; no JS, no layout shift (opacity/translate only). */
+@keyframes dc-reveal {
+  from { opacity: 0; translate: 0 var(--reveal-distance); }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    html:not([data-motion='reduce']) .reveal {
+      animation: dc-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+  }
+}

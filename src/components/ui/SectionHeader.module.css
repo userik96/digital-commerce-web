@@ -1,0 +1,13 @@
+.header {
+  display: grid;
+  gap: var(--space-5);
+  margin-block-end: clamp(var(--space-7), 4vw, var(--space-8));
+}
+.titles { display: grid; gap: var(--space-4); }
+.titles :is(h1, h2) { max-width: 18ch; }
+.eyebrow { margin: 0; }
+.aside { display: grid; gap: var(--space-5); justify-items: start; align-content: end; }
+@media (min-width: 64rem) {
+  .split { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: end; gap: var(--space-8); }
+  .split .titles { max-width: none; }
+}

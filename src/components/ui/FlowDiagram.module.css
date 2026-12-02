@@ -1,0 +1,35 @@
+.figure { display: grid; gap: var(--space-4); }
+.flow { display: grid; gap: var(--space-3); counter-reset: step; }
+.step {
+  position: relative;
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-5);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+}
+.index { color: var(--accent); }
+.system { font-family: var(--font-heading); font-weight: 700; font-size: var(--fs-h4); }
+.data { color: var(--fg-muted); font-size: var(--fs-small); }
+.caption { color: var(--fg-muted); font-size: var(--fs-small); }
+
+/* Connector between steps: vertical on mobile, horizontal on desktop. */
+.step + .step::before {
+  content: '';
+  position: absolute;
+  left: var(--space-6);
+  top: calc(-1 * var(--space-3));
+  width: 1px;
+  height: var(--space-3);
+  background: var(--accent-strong);
+}
+@media (min-width: 64rem) {
+  .flow { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: var(--space-5); }
+  .step + .step::before {
+    left: calc(-1 * var(--space-5));
+    top: 50%;
+    width: var(--space-5);
+    height: 1px;
+  }
+}
