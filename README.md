@@ -44,7 +44,7 @@ to see the internal `/styleguide` board.
 | `npm run qa:contrast` | WCAG contrast table for the token palette |
 
 ## Project status (2026-12-02)
-Phases 0–6 are complete. **Preview (Vercel login required):** https://digital-commerce-web-git-preview-iljazkasi-4534.vercel.app.
+Phases 0–6 are complete. **Preview (public, noindex):** https://digital-commerce-web-git-preview-iljazkasi-4534.vercel.app.
 It is deployed from the `preview` branch: `git push origin main:preview`. **Not yet:** custom domain, real email delivery
 (Resend), shared rate-limit store (Upstash), production. See the runbook, sections 3–7. Business facts (email, phone, address,
 legal entity, partner status) stay unpublished until they are confirmed ([docs/content-verification.md](docs/content-verification.md)).

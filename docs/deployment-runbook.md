@@ -6,7 +6,7 @@ and runs only after the owner approves it.
 **Current state (2026-12-02):** steps 1 and 2 are done (D53).
 - Repository: https://github.com/userik96/digital-commerce-web (private)
 - Vercel project: `digital-commerce-web` (team `iljazkasi-4534`)
-- **Preview link:** https://digital-commerce-web-git-preview-iljazkasi-4534.vercel.app (log in to Vercel to view)
+- **Preview link:** https://digital-commerce-web-git-preview-iljazkasi-4534.vercel.app (public since 2026-12-05, D54; still `noindex`)
 - To update the preview: `git push origin main:preview`.
 - Production builds from `main` are skipped by the Ignored Build Step until `INQUIRY_DELIVERY=resend` is set for Production. At that point they build normally.
 - Next: steps 3–7.
